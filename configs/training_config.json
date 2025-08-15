@@ -1,0 +1,11 @@
+{
+    "model_type": "xgboost",
+    "target_column": "target",
+    "model_params": {
+        "n_estimators": 100,
+        "max_depth": 5,
+        "learning_rate": 0.1,
+        "objective": "reg:squarederror"
+    },
+    "use_mlflow": true
+}
